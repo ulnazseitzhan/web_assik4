@@ -1,0 +1,99 @@
+/* Typography */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+h1, h2 {
+  color: #ffcc00;
+}
+
+/* Task 0 Responsive Typography */
+h1 {
+  font-size: 36px;
+}
+p {
+  font-size: 18px;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  body {
+    font-size: 14px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 993px) {
+  body {
+    font-size: 18px;
+  }
+}
+
+
+/* Task 1: Box Layout */
+.box-container {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+.box {
+  flex: 1;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+  border-radius: 8px;
+}
+.box1 { background: #007bff; }
+.box2 { background: #28a745; }
+.box3 { background: #dc3545; }
+
+@media (max-width: 768px) {
+  .box-container { flex-wrap: wrap; }
+  .box { flex: 0 0 48%; }
+}
+@media (max-width: 576px) {
+  .box { flex: 0 0 100%; }
+}
+
+/* Portfolio section */
+.portfolio-card {
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: #1f1f1f;
+  border: none;
+  color: #e0e0e0;
+}
+.card img {
+  border-bottom: 2px solid #ffcc00;
+}
+
+/* Hover эффект для карточек */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5); /* золотистое свечение */
+}
+
+
+/* Footer */
+footer {
+  background: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
